@@ -1,0 +1,11 @@
+from,to,distance_km
+Depot,North,8
+Depot,East,6
+Depot,South,10
+Depot,West,7
+North,East,5
+North,West,4
+North,South,9
+East,West,8
+East,South,3
+West,South,6

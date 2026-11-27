@@ -1,0 +1,120 @@
+{
+  "prioritized": [
+    {
+      "id": "P07",
+      "destination": "West",
+      "weight": 2,
+      "priority": 4,
+      "deadline": 3
+    },
+    {
+      "id": "P05",
+      "destination": "East",
+      "weight": 3,
+      "priority": 5,
+      "deadline": 4
+    },
+    {
+      "id": "P06",
+      "destination": "North",
+      "weight": 5,
+      "priority": 6,
+      "deadline": 5
+    },
+    {
+      "id": "P02",
+      "destination": "East",
+      "weight": 5,
+      "priority": 7,
+      "deadline": 6
+    },
+    {
+      "id": "P03",
+      "destination": "West",
+      "weight": 4,
+      "priority": 8,
+      "deadline": 8
+    },
+    {
+      "id": "P08",
+      "destination": "South",
+      "weight": 6,
+      "priority": 7,
+      "deadline": 9
+    },
+    {
+      "id": "P01",
+      "destination": "North",
+      "weight": 6,
+      "priority": 9,
+      "deadline": 10
+    },
+    {
+      "id": "P04",
+      "destination": "South",
+      "weight": 7,
+      "priority": 10,
+      "deadline": 14
+    }
+  ],
+  "selected": [
+    {
+      "id": "P01",
+      "destination": "North",
+      "weight": 6,
+      "priority": 9,
+      "deadline": 10
+    },
+    {
+      "id": "P03",
+      "destination": "West",
+      "weight": 4,
+      "priority": 8,
+      "deadline": 8
+    },
+    {
+      "id": "P05",
+      "destination": "East",
+      "weight": 3,
+      "priority": 5,
+      "deadline": 4
+    },
+    {
+      "id": "P07",
+      "destination": "West",
+      "weight": 2,
+      "priority": 4,
+      "deadline": 3
+    }
+  ],
+  "value": 26,
+  "total_weight": 15,
+  "capacity": 15,
+  "route": [
+    "Depot",
+    "East",
+    "North",
+    "West",
+    "Depot"
+  ],
+  "route_distance_km": 22.0,
+  "shortest_paths": {
+    "Depot->East": [
+      "Depot",
+      "East"
+    ],
+    "Depot->North": [
+      "Depot",
+      "North"
+    ],
+    "Depot->West": [
+      "Depot",
+      "West"
+    ]
+  },
+  "shortest_distances_km": {
+    "East": 6.0,
+    "North": 8.0,
+    "West": 7.0
+  }
+}
