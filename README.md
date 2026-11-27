@@ -48,7 +48,7 @@ The included data has eight parcels, a 15 kg capacity, and four delivery distric
 
 ## Submission report
 
-The accompanying `Mini_Courier_Planner_Report.docx` summarizes the design, algorithm choices, sample results, performance experiment, limitations, and execution steps.
+The accompanying `Mini_Courier_Planner_Report.docx` and `Mini_Courier_Planner.pdf` summarize the design, algorithm choices, sample results, performance experiment, limitations, and execution steps.
 
 ## Validation and limitations
 
