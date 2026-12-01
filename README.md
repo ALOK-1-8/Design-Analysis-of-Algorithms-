@@ -35,12 +35,19 @@ Python 3.10 or later; no third-party packages are required.
 
 ```bash
 python app.py
+python dashboard.py
 python app.py --capacity 12 --output results/plan.json
 python app.py --parcels data/sample_parcels.csv --roads data/sample_roads.csv --depot Depot
 python app.py --benchmark --output results/runtime.csv
 ```
 
 The included benchmark uses deterministic synthetic instances at 10, 25, 50, 100, and 200 parcels and writes observed timings. Timings depend on the machine and are evidence from one local run, not universal performance claims. The benchmark graph is a connected sparse ring with additional random roads.
+
+### Local dashboard
+
+Run `python dashboard.py`, then open `http://127.0.0.1:8765` in a browser. The dashboard uses the included sample files and provides a capacity and depot control, an earliest-deadline parcel table, the 0/1 knapsack selection, Dijkstra paths, the nearest-neighbor closed tour, and a runtime chart for five generated input sizes. It uses Python's standard library and runs only on the local computer. Press Ctrl+C in the terminal to stop it.
+
+![Dashboard view with the sample parcel plan and runtime comparison](results/dashboard_screenshot.png)
 
 ## Sample result
 
