@@ -1,6 +1,6 @@
 # Mini-Courier Planner
 
-**Student:** Alok Kumar  
+**Student:** Ankita Yadav  
 **Roll number:** 2501730006  
 **Course:** Design & Analysis of Algorithms (ETCCDA302)  
 **Institution:** K.R. Mangalam University, Gurugram, Haryana
